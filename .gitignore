@@ -1,0 +1,40 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+/TestResults/
+/Toonizer.Tests/TestResults/
+
+# VS tooling
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nuget.props
+*.nuget.targets
+
+# Resharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# OSX / Linux / Windows noise
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Generated documentation
+*.xml
+!Toonizer/bin/**/*.xml
